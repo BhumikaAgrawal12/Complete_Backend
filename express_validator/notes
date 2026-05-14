@@ -1,0 +1,8 @@
+JEST->js se ap jo b create krte ho 
+,wo shi tarike se kaam krra hai ya nhi 
+,usseh test krne k kaam mai aata hai jest package
+
+test krne k liye ek package ko need or pdti hai -->supertest package
+
+express validator-->as a middleware set up hota hai 
+->it is used to validate the data given by user user at frontend(ki user ne apni details shi di h ya nhi ->email password ka format)
